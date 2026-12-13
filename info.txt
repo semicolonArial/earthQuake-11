@@ -1,0 +1,25 @@
+Challenge: All the game's art is photos
+Theme: CRANKED TO 11!
+
+Ideas:
+* What if it was moving above lightspeed?? Probably pretty hard tho...
+* RPG?? Could be sweet.
+* Roguelike is great for jams, I think...
+* Music!!! Like the original...
+x Richter scale!!
+
+Overview:
+* You have to make earthquakes in a city, attempting to destroy it.
+* Skyscrapers sway? No problem, blow that shit up.
+* By clicking at a point, you create a tiny earthquake where you click.
+* As you destroy more buildings, your earthquake get stronger and stronger till you
+* are able to destroy the entire city at scale 11!
+* Physics-based puzzle game, I guess? At least at the start. As you get stronger,
+* you are able to ruin buildings easily.
+
+To-do:
+- make bounds and map
+x have upgrades on top of certain buildings
+sinister building in middle
+x buildings.
+x player movement and input.
